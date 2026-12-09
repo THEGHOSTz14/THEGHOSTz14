@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TECH_DIR = ROOT / "assets" / "tech"
 REPO_DIR = ROOT / "assets" / "repos"
 CACHE = Path(__file__).resolve().parent / ".icons"
-TILE_VERSION = "t10"
+TILE_VERSION = "t11"
 CARD_VERSION = "c6"
 
 FONT = "Segoe UI,Helvetica,Arial,sans-serif"

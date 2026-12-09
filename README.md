@@ -37,8 +37,8 @@
 
 <p align="center">
 
-<img src="assets/stats.svg?v=20261208s3" alt="GitHub stats" width="360">
-<img src="assets/streak.svg?v=20261208k1" alt="Contribution streak" width="360">
+<img src="assets/stats.svg?v=20261209s3" alt="GitHub stats" width="360">
+<img src="assets/streak.svg?v=20261209k1" alt="Contribution streak" width="360">
 
 </p>
 
@@ -48,7 +48,7 @@
 
 <p align="center">
 
-<img src="assets/tech/python.svg?v=t10" alt="Python" width="88"> <img src="assets/tech/c.svg?v=t10" alt="C" width="88"> <img src="assets/tech/cplusplus.svg?v=t10" alt="C++" width="88"> <img src="assets/tech/csharp.svg?v=t10" alt="C#" width="88"> <img src="assets/tech/gdscript.svg?v=t10" alt="GDScript" width="88"> <img src="assets/tech/javascript.svg?v=t10" alt="JavaScript" width="88"> <img src="assets/tech/typescript.svg?v=t10" alt="TypeScript" width="88"> <img src="assets/tech/sql.svg?v=t10" alt="SQL" width="88"> <img src="assets/tech/bash.svg?v=t10" alt="Bash" width="88"> <img src="assets/tech/matlab.svg?v=t10" alt="MATLAB" width="88">
+<img src="assets/tech/python.svg?v=t11" alt="Python" width="88"> <img src="assets/tech/csharp.svg?v=t11" alt="C#" width="88"> <img src="assets/tech/gdscript.svg?v=t11" alt="GDScript" width="88"> <img src="assets/tech/typescript.svg?v=t11" alt="TypeScript" width="88"> <img src="assets/tech/sql.svg?v=t11" alt="SQL" width="88">
 
 </p>
 
@@ -56,15 +56,7 @@
 
 <p align="center">
 
-<img src="assets/tech/html5.svg?v=t10" alt="HTML5" width="88"> <img src="assets/tech/css3.svg?v=t10" alt="CSS3" width="88"> <img src="assets/tech/react.svg?v=t10" alt="React" width="88"> <img src="assets/tech/vite.svg?v=t10" alt="Vite" width="88"> <img src="assets/tech/node-js.svg?v=t10" alt="Node.js" width="88"> <img src="assets/tech/express.svg?v=t10" alt="Express" width="88"> <img src="assets/tech/tailwind-css.svg?v=t10" alt="Tailwind CSS" width="88"> <img src="assets/tech/nginx.svg?v=t10" alt="Nginx" width="88"> <img src="assets/tech/flask.svg?v=t10" alt="Flask" width="88"> <img src="assets/tech/fastapi.svg?v=t10" alt="FastAPI" width="88"> <img src="assets/tech/gh-pages.svg?v=t10" alt="GH Pages" width="88">
-
-</p>
-
-**AI / CV / data**
-
-<p align="center">
-
-<img src="assets/tech/tensorflow.svg?v=t10" alt="TensorFlow" width="88"> <img src="assets/tech/pytorch.svg?v=t10" alt="PyTorch" width="88"> <img src="assets/tech/keras.svg?v=t10" alt="Keras" width="88"> <img src="assets/tech/opencv.svg?v=t10" alt="OpenCV" width="88"> <img src="assets/tech/scikit-learn.svg?v=t10" alt="scikit-learn" width="88"> <img src="assets/tech/numpy.svg?v=t10" alt="NumPy" width="88"> <img src="assets/tech/pandas.svg?v=t10" alt="Pandas" width="88"> <img src="assets/tech/ultralytics-yolo.svg?v=t10" alt="Ultralytics YOLO" width="88"> <img src="assets/tech/hugging-face.svg?v=t10" alt="Hugging Face" width="88"> <img src="assets/tech/ollama.svg?v=t10" alt="Ollama" width="88"> <img src="assets/tech/cuda.svg?v=t10" alt="CUDA" width="88"> <img src="assets/tech/jupyter.svg?v=t10" alt="Jupyter" width="88">
+<img src="assets/tech/html5.svg?v=t11" alt="HTML5" width="88"> <img src="assets/tech/react.svg?v=t11" alt="React" width="88"> <img src="assets/tech/node-js.svg?v=t11" alt="Node.js" width="88"> <img src="assets/tech/nginx.svg?v=t11" alt="Nginx" width="88"> <img src="assets/tech/flask.svg?v=t11" alt="Flask" width="88">
 
 </p>
 
@@ -72,7 +64,7 @@
 
 <p align="center">
 
-<img src="assets/tech/godot-4.svg?v=t10" alt="Godot 4" width="88"> <img src="assets/tech/unity.svg?v=t10" alt="Unity" width="88"> <img src="assets/tech/unreal-engine.svg?v=t10" alt="Unreal Engine" width="88"> <img src="assets/tech/blender.svg?v=t10" alt="Blender" width="88"> <img src="assets/tech/clion.svg?v=t10" alt="CLion" width="88"> <img src="assets/tech/rider.svg?v=t10" alt="Rider" width="88"> <img src="assets/tech/tinkercad.svg?v=t10" alt="TinkerCAD" width="88"> <img src="assets/tech/sketchup.svg?v=t10" alt="SketchUp" width="88">
+<img src="assets/tech/godot-4.svg?v=t11" alt="Godot 4" width="88"> <img src="assets/tech/unity.svg?v=t11" alt="Unity" width="88"> <img src="assets/tech/unreal-engine.svg?v=t11" alt="Unreal Engine" width="88"> <img src="assets/tech/blender.svg?v=t11" alt="Blender" width="88"> <img src="assets/tech/clion.svg?v=t11" alt="CLion" width="88"> <img src="assets/tech/rider.svg?v=t11" alt="Rider" width="88"> <img src="assets/tech/tinkercad.svg?v=t11" alt="TinkerCAD" width="88"> <img src="assets/tech/sketchup.svg?v=t11" alt="SketchUp" width="88">
 
 </p>
 
@@ -80,7 +72,7 @@
 
 <p align="center">
 
-<img src="assets/tech/siemens-s7.svg?v=t10" alt="Siemens S7" width="88"> <img src="assets/tech/tia-portal.svg?v=t10" alt="TIA Portal" width="88"> <img src="assets/tech/allen-bradley.svg?v=t10" alt="Allen-Bradley" width="88"> <img src="assets/tech/studio-5000.svg?v=t10" alt="Studio 5000" width="88"> <img src="assets/tech/schneider-electric.svg?v=t10" alt="Schneider Electric" width="88"> <img src="assets/tech/abb.svg?v=t10" alt="ABB" width="88"> <img src="assets/tech/delta.svg?v=t10" alt="Delta" width="88"> <img src="assets/tech/panasonic-fpwin.svg?v=t10" alt="Panasonic FPWIN" width="88"> <img src="assets/tech/mitsubishi-gx-works.svg?v=t10" alt="Mitsubishi GX Works" width="88"> <img src="assets/tech/keyence-kv-studio.svg?v=t10" alt="Keyence KV Studio" width="88"> <img src="assets/tech/omron-cx-programmer.svg?v=t10" alt="Omron CX-Programmer" width="88"> <img src="assets/tech/ignition-scada.svg?v=t10" alt="Ignition SCADA" width="88"> <img src="assets/tech/mqtt.svg?v=t10" alt="MQTT" width="88"> <img src="assets/tech/modbus.svg?v=t10" alt="Modbus" width="88"> <img src="assets/tech/opc-ua.svg?v=t10" alt="OPC UA" width="88">
+<img src="assets/tech/siemens-s7.svg?v=t11" alt="Siemens S7" width="88"> <img src="assets/tech/tia-portal.svg?v=t11" alt="TIA Portal" width="88"> <img src="assets/tech/allen-bradley.svg?v=t11" alt="Allen-Bradley" width="88"> <img src="assets/tech/studio-5000.svg?v=t11" alt="Studio 5000" width="88"> <img src="assets/tech/schneider-electric.svg?v=t11" alt="Schneider Electric" width="88"> <img src="assets/tech/abb.svg?v=t11" alt="ABB" width="88"> <img src="assets/tech/delta.svg?v=t11" alt="Delta" width="88"> <img src="assets/tech/panasonic-fpwin.svg?v=t11" alt="Panasonic FPWIN" width="88"> <img src="assets/tech/mitsubishi-gx-works.svg?v=t11" alt="Mitsubishi GX Works" width="88"> <img src="assets/tech/keyence-kv-studio.svg?v=t11" alt="Keyence KV Studio" width="88"> <img src="assets/tech/omron-cx-programmer.svg?v=t11" alt="Omron CX-Programmer" width="88"> <img src="assets/tech/ignition-scada.svg?v=t11" alt="Ignition SCADA" width="88"> <img src="assets/tech/mqtt.svg?v=t11" alt="MQTT" width="88"> <img src="assets/tech/modbus.svg?v=t11" alt="Modbus" width="88"> <img src="assets/tech/opc-ua.svg?v=t11" alt="OPC UA" width="88">
 
 </p>
 
@@ -88,7 +80,7 @@
 
 <p align="center">
 
-<img src="assets/tech/ladder-logic.svg?v=t10" alt="Ladder Logic" width="88"> <img src="assets/tech/vfd-and-servo.svg?v=t10" alt="VFD & Servo" width="88"> <img src="assets/tech/24v-dc-sensor.svg?v=t10" alt="24V DC / Sensor" width="88"> <img src="assets/tech/relay-and-contactor.svg?v=t10" alt="Relay & Contactor" width="88"> <img src="assets/tech/panel-wiring.svg?v=t10" alt="Panel Wiring" width="88"> <img src="assets/tech/autocad-electrical.svg?v=t10" alt="AutoCAD Electrical" width="88"> <img src="assets/tech/eplan.svg?v=t10" alt="EPLAN" width="88"> <img src="assets/tech/labview.svg?v=t10" alt="LabVIEW" width="88"> <img src="assets/tech/proteus.svg?v=t10" alt="Proteus" width="88"> <img src="assets/tech/ltspice.svg?v=t10" alt="LTspice" width="88"> <img src="assets/tech/multisim.svg?v=t10" alt="Multisim" width="88">
+<img src="assets/tech/ladder-logic.svg?v=t11" alt="Ladder Logic" width="88"> <img src="assets/tech/vfd-and-servo.svg?v=t11" alt="VFD & Servo" width="88"> <img src="assets/tech/24v-dc-sensor.svg?v=t11" alt="24V DC / Sensor" width="88"> <img src="assets/tech/relay-and-contactor.svg?v=t11" alt="Relay & Contactor" width="88"> <img src="assets/tech/panel-wiring.svg?v=t11" alt="Panel Wiring" width="88"> <img src="assets/tech/autocad-electrical.svg?v=t11" alt="AutoCAD Electrical" width="88"> <img src="assets/tech/eplan.svg?v=t11" alt="EPLAN" width="88"> <img src="assets/tech/labview.svg?v=t11" alt="LabVIEW" width="88"> <img src="assets/tech/proteus.svg?v=t11" alt="Proteus" width="88"> <img src="assets/tech/ltspice.svg?v=t11" alt="LTspice" width="88"> <img src="assets/tech/multisim.svg?v=t11" alt="Multisim" width="88">
 
 </p>
 
@@ -96,7 +88,7 @@
 
 <p align="center">
 
-<img src="assets/tech/git.svg?v=t10" alt="Git" width="88"> <img src="assets/tech/github.svg?v=t10" alt="GitHub" width="88"> <img src="assets/tech/gitlab.svg?v=t10" alt="GitLab" width="88"> <img src="assets/tech/docker.svg?v=t10" alt="Docker" width="88"> <img src="assets/tech/kubernetes.svg?v=t10" alt="Kubernetes" width="88"> <img src="assets/tech/linux.svg?v=t10" alt="Linux" width="88"> <img src="assets/tech/ubuntu.svg?v=t10" alt="Ubuntu" width="88"> <img src="assets/tech/debian.svg?v=t10" alt="Debian" width="88"> <img src="assets/tech/kali-linux.svg?v=t10" alt="Kali Linux" width="88"> <img src="assets/tech/vs-code.svg?v=t10" alt="VS Code" width="88"> <img src="assets/tech/vim.svg?v=t10" alt="Vim" width="88"> <img src="assets/tech/ansible.svg?v=t10" alt="Ansible" width="88"> <img src="assets/tech/terraform.svg?v=t10" alt="Terraform" width="88"> <img src="assets/tech/jenkins.svg?v=t10" alt="Jenkins" width="88"> <img src="assets/tech/aws.svg?v=t10" alt="AWS" width="88"> <img src="assets/tech/google-cloud.svg?v=t10" alt="Google Cloud" width="88"> <img src="assets/tech/azure.svg?v=t10" alt="Azure" width="88"> <img src="assets/tech/cloudflare.svg?v=t10" alt="Cloudflare" width="88"> <img src="assets/tech/grafana.svg?v=t10" alt="Grafana" width="88"> <img src="assets/tech/prometheus.svg?v=t10" alt="Prometheus" width="88"> <img src="assets/tech/windows-terminal.svg?v=t10" alt="Windows Terminal" width="88"> <img src="assets/tech/android.svg?v=t10" alt="Android" width="88">
+<img src="assets/tech/git.svg?v=t11" alt="Git" width="88"> <img src="assets/tech/github.svg?v=t11" alt="GitHub" width="88"> <img src="assets/tech/kali-linux.svg?v=t11" alt="Kali Linux" width="88"> <img src="assets/tech/ubuntu.svg?v=t11" alt="Ubuntu" width="88"> <img src="assets/tech/vim.svg?v=t11" alt="Vim" width="88">
 
 </p>
 
@@ -104,7 +96,7 @@
 
 <p align="center">
 
-<img src="assets/tech/arduino.svg?v=t10" alt="Arduino" width="88"> <img src="assets/tech/raspberry-pi.svg?v=t10" alt="Raspberry Pi" width="88"> <img src="assets/tech/esp32.svg?v=t10" alt="ESP32" width="88"> <img src="assets/tech/stm32.svg?v=t10" alt="STM32" width="88"> <img src="assets/tech/home-assistant.svg?v=t10" alt="Home Assistant" width="88">
+<img src="assets/tech/arduino.svg?v=t11" alt="Arduino" width="88"> <img src="assets/tech/raspberry-pi.svg?v=t11" alt="Raspberry Pi" width="88"> <img src="assets/tech/esp32.svg?v=t11" alt="ESP32" width="88"> <img src="assets/tech/stm32.svg?v=t11" alt="STM32" width="88"> <img src="assets/tech/home-assistant.svg?v=t11" alt="Home Assistant" width="88">
 
 </p>
 
@@ -112,25 +104,25 @@
 
 <p align="center">
 
-<a href="https://github.com/THEGHOSTz14/GHOST_WEB_GAME-"><img src="assets/repos/GHOST_WEB_GAME-.svg?v=20261208c6" alt="GHOST_WEB_GAME-" width="480"></a>
+<a href="https://github.com/THEGHOSTz14/GHOST_WEB_GAME-"><img src="assets/repos/GHOST_WEB_GAME-.svg?v=20261209c6" alt="GHOST_WEB_GAME-" width="480"></a>
 
 </p>
 
 <p align="center">
 
-<a href="https://github.com/THEGHOSTz14/YOLO-BASIC-MODEL"><img src="assets/repos/YOLO-BASIC-MODEL.svg?v=20261208c6" alt="YOLO-BASIC-MODEL" width="480"></a>
+<a href="https://github.com/THEGHOSTz14/YOLO-BASIC-MODEL"><img src="assets/repos/YOLO-BASIC-MODEL.svg?v=20261209c6" alt="YOLO-BASIC-MODEL" width="480"></a>
 
 </p>
 
 <p align="center">
 
-<a href="https://github.com/THEGHOSTz14/C-"><img src="assets/repos/C-.svg?v=20261208c6" alt="C-" width="480"></a>
+<a href="https://github.com/THEGHOSTz14/C-"><img src="assets/repos/C-.svg?v=20261209c6" alt="C-" width="480"></a>
 
 </p>
 
 <p align="center">
 
-<a href="https://github.com/THEGHOSTz14/PROFICADDD"><img src="assets/repos/PROFICADDD.svg?v=20261208c6" alt="PROFICADDD" width="480"></a>
+<a href="https://github.com/THEGHOSTz14/PROFICADDD"><img src="assets/repos/PROFICADDD.svg?v=20261209c6" alt="PROFICADDD" width="480"></a>
 
 </p>
 
@@ -144,7 +136,7 @@
 
 <p align="center">
 
-<img src="assets/languages.svg?v=20261208c6" alt="Most used languages" width="340">
+<img src="assets/languages.svg?v=20261209c6" alt="Most used languages" width="340">
 
 </p>
 

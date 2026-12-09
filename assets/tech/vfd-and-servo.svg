@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="96" height="118" viewBox="0 0 96 118" role="img" aria-label="VFD &amp; Servo">
-<!-- t10 -->
+<!-- t11 -->
 <style>
-  .float { animation: float 6.4s ease-in-out infinite; animation-delay: -0.30s; }
-  .spin { transform-box: fill-box; transform-origin: 50% 50%; animation: spin 12s linear infinite; animation-delay: -0.30s; }
-  .gleam { animation: gleam 12s ease-in-out infinite; animation-delay: -0.30s; }
+  .float { animation: float 6.4s ease-in-out infinite; animation-delay: -4.60s; }
+  .spin { transform-box: fill-box; transform-origin: 50% 50%; animation: spin 12s linear infinite; animation-delay: -4.60s; }
+  .gleam { animation: gleam 12s ease-in-out infinite; animation-delay: -4.60s; }
   @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
   @keyframes spin {
     0%, 50% { transform: perspective(190px) rotateY(0deg); opacity: 1; }
