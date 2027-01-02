@@ -37,8 +37,8 @@
 
 <p align="center">
 
-<img src="assets/stats.svg?v=20270101s3" alt="GitHub stats" width="360">
-<img src="assets/streak.svg?v=20270101k1" alt="Contribution streak" width="360">
+<img src="assets/stats.svg?v=20270102s3" alt="GitHub stats" width="360">
+<img src="assets/streak.svg?v=20270102k1" alt="Contribution streak" width="360">
 
 </p>
 
@@ -104,25 +104,25 @@
 
 <p align="center">
 
-<a href="https://github.com/THEGHOSTz14/GHOST_WEB_GAME-"><img src="assets/repos/GHOST_WEB_GAME-.svg?v=20270101c6" alt="GHOST_WEB_GAME-" width="480"></a>
+<a href="https://github.com/THEGHOSTz14/GHOST_WEB_GAME-"><img src="assets/repos/GHOST_WEB_GAME-.svg?v=20270102c6" alt="GHOST_WEB_GAME-" width="480"></a>
 
 </p>
 
 <p align="center">
 
-<a href="https://github.com/THEGHOSTz14/YOLO-BASIC-MODEL"><img src="assets/repos/YOLO-BASIC-MODEL.svg?v=20270101c6" alt="YOLO-BASIC-MODEL" width="480"></a>
+<a href="https://github.com/THEGHOSTz14/YOLO-BASIC-MODEL"><img src="assets/repos/YOLO-BASIC-MODEL.svg?v=20270102c6" alt="YOLO-BASIC-MODEL" width="480"></a>
 
 </p>
 
 <p align="center">
 
-<a href="https://github.com/THEGHOSTz14/C-"><img src="assets/repos/C-.svg?v=20270101c6" alt="C-" width="480"></a>
+<a href="https://github.com/THEGHOSTz14/C-"><img src="assets/repos/C-.svg?v=20270102c6" alt="C-" width="480"></a>
 
 </p>
 
 <p align="center">
 
-<a href="https://github.com/THEGHOSTz14/PROFICADDD"><img src="assets/repos/PROFICADDD.svg?v=20270101c6" alt="PROFICADDD" width="480"></a>
+<a href="https://github.com/THEGHOSTz14/PROFICADDD"><img src="assets/repos/PROFICADDD.svg?v=20270102c6" alt="PROFICADDD" width="480"></a>
 
 </p>
 
@@ -136,7 +136,7 @@
 
 <p align="center">
 
-<img src="assets/languages.svg?v=20270101c6" alt="Most used languages" width="340">
+<img src="assets/languages.svg?v=20270102c6" alt="Most used languages" width="340">
 
 </p>
 
@@ -163,7 +163,7 @@
 
 <div align="center">
 
-  <img src="assets/profile-card.png?v=37d5def3" alt="Profile card" width="100%">
+  <img src="assets/profile-card.png?v=cb209d84" alt="Profile card" width="100%">
 
 </div>
 
